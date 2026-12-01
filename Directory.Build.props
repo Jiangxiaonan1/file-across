@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <RestorePackagesPath>D:\dotnet-cache\packages\</RestorePackagesPath>
+  </PropertyGroup>
+</Project>
